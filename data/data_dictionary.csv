@@ -1,0 +1,17 @@
+column,description,data_type
+customer_id,Unique customer identifier,Text
+gender,Customer gender category,Category
+senior_citizen,1 = senior citizen; 0 = otherwise,Integer
+tenure_months,Number of months with the provider,Integer
+phone_service,Whether the customer has phone service,Category
+multiple_lines,Whether multiple phone lines are active,Category
+internet_service,Internet service type,Category
+online_security,Online security add-on status,Category
+tech_support,Technical support add-on status,Category
+streaming_tv,Streaming TV add-on status,Category
+contract_type,Customer contract term,Category
+paperless_billing,Paperless billing status,Category
+payment_method,Customer payment method,Category
+monthly_charges,Current monthly customer charge,Decimal
+total_charges,Approximate cumulative charges,Decimal
+churn,Target: Yes if customer left; otherwise No,Category

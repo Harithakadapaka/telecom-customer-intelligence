@@ -1,0 +1,11 @@
+customer_id,gender,senior_citizen,tenure_months,phone_service,multiple_lines,internet_service,online_security,tech_support,streaming_tv,contract_type,paperless_billing,payment_method,monthly_charges,total_charges,Actual Churn,Predicted Churn,Churn Probability (%),Risk Category
+CUST03491,Female,0,13.0,Yes,Yes,Fiber optic,No,Yes,Yes,Month-to-month,No,Credit card,106.13,1223.65,No,Yes,76.09,High
+CUST04561,Female,0,29.0,Yes,Yes,Fiber optic,No,Yes,Yes,Month-to-month,Yes,Credit card,106.99,2940.82,Yes,Yes,62.25,High
+CUST00843,Male,0,49.0,Yes,No,Fiber optic,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer,108.77,5717.12,No,No,43.06,Medium
+CUST02075,Male,1,18.0,Yes,No,Fiber optic,No,No,Yes,Month-to-month,No,Mailed check,83.13,1662.79,No,Yes,82.54,High
+CUST00930,Male,0,11.0,Yes,No,Fiber optic,No,No,No,Month-to-month,Yes,Bank transfer,92.62,967.95,No,Yes,82.38,High
+CUST03032,Female,1,61.0,Yes,No,No,No internet service,No internet service,No internet service,Month-to-month,No,Electronic check,50.02,3247.77,No,No,26.98,Low
+CUST02197,Female,0,48.0,Yes,Yes,DSL,Yes,Yes,No,Month-to-month,Yes,Credit card,79.6,4229.89,No,No,27.04,Low
+CUST03924,Female,0,1.0,Yes,No,Fiber optic,Yes,No,Yes,Two year,Yes,Electronic check,104.28,111.36,Yes,Yes,76.64,High
+CUST04896,Female,1,17.0,Yes,No,No,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,35.62,672.55,No,No,30.72,Medium
+CUST03102,Female,0,6.0,Yes,Yes,DSL,Yes,No,Yes,Month-to-month,Yes,Bank transfer,84.25,545.72,Yes,Yes,68.51,High
